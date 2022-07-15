@@ -31,7 +31,6 @@ Olen jatkanut projektin kehittämistä yhdessä Nestori Virtasen kanssa. Pyysin 
 | 19.1.  | 0.5  | bugikorjauksia |
 | yht  | 92 | |
 
-
 | päivä | aika | mitä tein  |
 | :----:|:-----| :-----|
 | 27.1.  | 1.5  | asiakaspalaveri |
@@ -52,6 +51,36 @@ Olen jatkanut projektin kehittämistä yhdessä Nestori Virtasen kanssa. Pyysin 
 | 27.2.  | 1    | polkujen refaktorointi |
 | 28.2.  | 8    | ostoskori - sivupohja pöytälaite- ja tabletti-näkymälle, tyyliparannuksia |
 | yht  | 93 | |
+
+
+| päivä | aika | mitä tein  |
+| :----:|:-----| :-----|
+| 1.3.  | 3    | ostoskori - maksuvaihtoehdot ja tuotteen saatavuuden tarkastaminen ennen tilauksen hyväksymistä |
+| 2.3.  | 5.5  | ostoskori - tuotteen saatavuuden tarkastaminen ennen tilauksen hyväksymistä |
+| 3.3.  | 5    | asiakaspalaveri, ostoskori - tilauksen lähettämisen jälkeiset ilmoitukset tuotteen saatavuuden muutoksista |
+| 4.3.  | 7.5  | ostoskori - tilauksen lähettämisen jälkeiset ilmoitukset tuotteen saatavuuden muutoksista ym. |
+| 5.3.  | 5.5  | karttasivu - uuden toiminnallisuuden sunnittelu |
+| 6.3.  | 9    | karttasivun refaktorointi |
+| 8.3.  | 5    | karttasivun refaktorointi |
+| 9.3.  | 1    | karttasivun refaktorointi |
+| 10.3. | 3.5  | karttasivun refaktorointi |
+| 11.3. | 7.5  | karttasivun refaktorointi |
+| 12.3. | 5.5  | karttasivun refaktorointi |
+| 13.3. | 7    | karttasivun refaktorointi, tapahtumasivun tyyliparannuksia, bugikorjauksia |
+| 14.3. | 3    | asiakaspalaveri, taahtumasivu - sivupohja pöytälaite- ja tabletti-näkymälle, bugikorjauksia |
+| 15.3. | 8.5  | myyjän kotisivu - sivupohja pöytälaite- ja tabletti-näkymälle, myyjän tilaukset -sivun tyyliparannuksia |
+| 16.3. | 7    | myyjän tapahtumakohtaiset tilaukset -sivun tyyliparannuksia |
+| 17.3. | 4    | asiakaspalaveri, myyjän tapahtumakohtaiset tilaukset -sivun tyyliparannuksia |
+| 18.3. | 7    | myyjän tapahtumakohtaiset tilaukset -sivu - tilauksen poisto -ominaisuus |
+| 20.3. | 4    | karttasivun kalenterinäkymä |
+| 21.3. | 5.5  | karttasivun kalenterinäkymä |
+| 22.3. | 7    | karttasivun kalenterinäkymä |
+| 24.3. | 6.5  | asiakaspalaveri, karttasivu - sivupohja pöytälaite- ja tabletti-näkymälle  |
+| 25.3. | 5    | karttasivun refaktorointi |
+| 28.3. | 3    | karttasivun kalenterinäkymä |
+| 29.3. | 6    | karttasivun kalenterinäkymä |
+| 31.3. | 2    | asiakaspalaveri |
+| yht  |  | |
 
 | 8.12. | 5    | käyttöliittymän alustava toteutus, todojen luominen |
 | 20.2. | 3    | käyttäjänhallinta, tallennus tiedostoon, rakenteen refaktorointi |
