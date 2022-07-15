@@ -32,6 +32,26 @@ Olen jatkanut projektin kehittämistä yhdessä Nestori Virtasen kanssa. Pyysin 
 | yht  | 92 | |
 
 
+| päivä | aika | mitä tein  |
+| :----:|:-----| :-----|
+| 27.1.  | 1.5  | asiakaspalaveri |
+| 1.2.   | 7    | tapahtumasivu - tuotteiden suodattaminen |
+| 2.2.   | 7    | tyyliparannuksia, riippuvuuksien päivittäminen |
+| 3.2.   | 1.25 | asiakaspalaveri |
+| 10.2.  | 2.75 | asiakaspalaveri |
+| 12.2.  | 4    | tyyliparannuksia, tuotteen lisäämislomakkeen refaktorointi |
+| 13.2.  | 1    | tilaukset sivu - tilausten sorttaus aikajärjestyksessä |
+| 16.2.  | 8.5  | tuotteen lisäämislomakkeen refaktorointi, karttasivu - näytä vain ne tapahtumat, joissa on tuotteita myytävänä |
+| 17.2.  | 6.5  | asiakaspalaveri, tilaukset sivu - tilausten erittely menneisiin ja tuleviin, tuotesivun tyyliparannuksia |
+| 18.2.  | 6    | tyyliparannuksia |
+| 20.2.  | 6    | sovelluksen rakenteen refaktorointi |
+| 21.2.  | 10.5 | sovelluksen rakenteen refaktorointi |
+| 22.2.  | 11   | sovelluksen rakenteen refaktorointi |
+| 23.2.  | 9    | sovelluksen rakenteen refaktorointi |
+| 24.2.  | 2    | asiakaspalaveri |
+| 27.2.  | 1    | polkujen refaktorointi |
+| 28.2.  | 8    | ostoskori - sivupohja pöytälaite- ja tabletti-näkymälle, tyyliparannuksia |
+| yht  | 93 | |
 
 | 8.12. | 5    | käyttöliittymän alustava toteutus, todojen luominen |
 | 20.2. | 3    | käyttäjänhallinta, tallennus tiedostoon, rakenteen refaktorointi |
