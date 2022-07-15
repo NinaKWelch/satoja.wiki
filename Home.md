@@ -22,8 +22,15 @@ Olen jatkanut projektin kehittämistä yhdessä Nestori Virtasen kanssa. Pyysin 
 | 31.12. | 2    | käytönhallinta ei-kirjautuneille |
 | 5.1.   | 2.5  | asiakaspalaveri |
 | 6.1.   | 5    | uusi navigointipalkki ja GDPR-hyväksyntäkäytäntö |
-|  |     |  |
-|  |     |  |
+| 10.1.  | 1    | tyyliparannuksia |
+| 12.1.  | 1    | tyyliparannuksia |
+| 13.1.  | 6.5  | asiakaspalaveri, koodin linttausta ja bugikorjauksia |
+| 14.1.  | 0.5  | bugikorjauksia |
+| 17.1.  | 5.5  | uusi sivu rekiströitymisen viimeistelylle |
+| 18.1.  | 1.5  | poista edellytys puhelinnumeron lisäämiselle rekisteröitymisen yhteydessä |
+| 19.1.  | 0.5  | bugikorjauksia |
+| yht  | 92 | |
+
 
 
 | 8.12. | 5    | käyttöliittymän alustava toteutus, todojen luominen |
@@ -36,4 +43,4 @@ Olen jatkanut projektin kehittämistä yhdessä Nestori Virtasen kanssa. Pyysin 
 | 5.3.  | 2    | arkkitehtuurikuvauksen tarkennus |
 |       | 1    | käyttöohje |
 | 6.3.  | 2    | testaus |
-| yht   | 28   | | 
+| yht   | 92   | | 
