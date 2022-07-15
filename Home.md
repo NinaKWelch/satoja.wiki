@@ -101,16 +101,35 @@ Olen jatkanut projektin kehittämistä yhdessä Nestori Virtasen kanssa. Pyysin 
 | 28.4. | 4.5  | suunnittelu (SEO ja some-jakaminen) |
 | 29.4. | 8    | suunnittelu ja toteutus (openGraph ja meta-tagien lisäys) |
 | 30.4. | 2    | jakamislinkki ja ponnahdusikkuna |
-| yht  |  | |
+| yht  | 83.5 | |
 
-| 8.12. | 5    | käyttöliittymän alustava toteutus, todojen luominen |
-| 20.2. | 3    | käyttäjänhallinta, tallennus tiedostoon, rakenteen refaktorointi |
-|       | 2    | sovelluksen rakenteen refaktorointi |
-|       | 2    | määrittelydokumentti |
-| 21.2. | 4    | arkkitehtuurikuvaus |
-|       | 5    | testaus |
-| 4.3.  | 1    | koodin refaktorointia |
-| 5.3.  | 2    | arkkitehtuurikuvauksen tarkennus |
-|       | 1    | käyttöohje |
-| 6.3.  | 2    | testaus |
-| yht   | 83.5   | | 
+| 1.5. | 4    | jakamislinkki ja ponnahdusikkuna |
+| 2.5  | 6    | toiminnallisuuden parannuksia |
+| 3.5  | 5    | asiakaspalaveri, bugikorjauksia |
+| 4.5  | 4    | Facebook-kirjautumista koskevien ongelmien selvittäminen, virheellisen url-osoitteen käsittely |
+| 5.5  | 10   | Facebook-kirjautumista koskevien ongelmien selvittäminen, myyjän tilaukset - estä vanhentuneen tilauksen poistaminen, myyjäsivun parannuksia |
+| 10.5  | 5    | tapahtumasivu - tuotekohtaiset ilmoitukset (tuotemäärän rajallisuus, tilausaika päättymässä, tilausaikaa jäljellä vajaa tunti), myyjäsivun parannuksia  |
+| 11.5  | 4    | tapahtumasivu - tuotekohtaiset ilmoitukset, karttasivu - karttamerkkien virhekäsittely |
+| 12.5  | 2    | asiakaspalaveri |
+| 19.5  | 1    | asiakaspalaveri |
+| 21.5  | 3    | toiminnallisuuden parannuksia |
+| 22.5  | 3    | toiminnallisuuden parannuksia |
+| 26.5  | 2.5  | suunnittelu (miten saada meta-tagit toimimaan sivukohtaisesti) |
+| 27.5  | 2    | asiakaspalaveri |
+| 29.5  | 6    | riippuvuuspäivitys, toiminnallisuus- ja tyyliparannuksia |
+| 30.5  | 4    | toiminnallisuuden parannuksia ja bugikorjauksia |
+| 31.5  | 5.5  | bugikorjauksia, tekninen palaveri |
+| 1.6  | 6.5  | toiminnallisuuden parannuksia, bugikorjauksia |
+| 2.6  | 7    | toiminnallisuuden parannuksia, bugikorjauksia |
+| 3.6  | 5    | tapahtumasivu - suodattimien ja url querien yhtenäistäminen |
+| 5.6  | 5    | tapahtumasivu - suodattimien ja url querien yhtenäistäminen |
+| 6.6  | 3    | toiminnallisuuden parannuksia |
+| 7.6  | 1    | toiminnallisuuden parannuksia |
+| 8.6  | 6    | suunnittelu (miten saada meta-tagit toimimaan sivukohtaisesti) |
+| 9.6  | 1    | tyyliparannuksia |
+| 12.6  | 3    | prerender.io integrointi ja testaaminen palvelimella |
+| 13.6  | 2    | prerender.io integrointi ja testaaminen palvelimella |
+| 14.6  | 2    | bugikorjauksia |
+| 15.6  | 5.5  | toiminnallisuuden parannuksia, bugikorjauksia |
+| 16.6  | 8    | prerender.io integrointi front-endissä |
+| yht   | 122  | | 
