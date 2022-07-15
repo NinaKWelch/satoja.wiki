@@ -52,7 +52,6 @@ Olen jatkanut projektin kehittämistä yhdessä Nestori Virtasen kanssa. Pyysin 
 | 28.2.  | 8    | ostoskori - sivupohja pöytälaite- ja tabletti-näkymälle, tyyliparannuksia |
 | yht  | 93 | |
 
-
 | päivä | aika | mitä tein  |
 | :----:|:-----| :-----|
 | 1.3.  | 3    | ostoskori - maksuvaihtoehdot ja tuotteen saatavuuden tarkastaminen ennen tilauksen hyväksymistä |
@@ -80,6 +79,28 @@ Olen jatkanut projektin kehittämistä yhdessä Nestori Virtasen kanssa. Pyysin 
 | 28.3. | 3    | karttasivun kalenterinäkymä |
 | 29.3. | 6    | karttasivun kalenterinäkymä |
 | 31.3. | 2    | asiakaspalaveri |
+| yht  | 133.5 | |
+
+| päivä | aika | mitä tein  |
+| :----:|:-----| :-----|
+| 1.4. | 2     | karttasivun lataamisnäkymä |
+| 3.4. | 11.5  | karttasivun kalenterinäkymä, tapahtumasivun parannuksia |
+| 4.4. | 4.5   | karttasivun kalenterinäkymä, tapahtumasivun parannuksia |
+| 5.4. | 4.5   | tyyliparannuksia, tuotesivu - sivupohja pöytälaite- ja tabletti-näkymälle |
+| 7.4. | 2    | asiakaspalaveri |
+| 10.4. | 3.5   | karttasivun kalenterinäkymä, tapahtumasivun ja tuotesivun parannuksia |
+| 14.4. | 4    | asiakaspalaveri, bugikorjauksia |
+| 15.4. | 3    | bugikorjauksia |
+| 16.4. | 3    | tapahtumasivun refaktorointi |
+| 17.4. | 5.5  | tapahtumasivun ja ostoskorin refaktorointi |
+| 18.4. | 3    | tuote- ja noudot-sivujen refaktorointi |
+| 19.4. | 3.5  | noudot-sivun refaktorointi, suunnittelu (miten sivuja voi jakaa somessa) |
+| 20.4. | 5.5  | tapahtumasivu - query url-osoitteelle (react router) |
+| 21.4. | 8    | asiakaspalaveri, toiminnallisuuden parannuksia |
+| 22.4. | 5.5  | toiminnallisuuden parannuksia |
+| 28.4. | 4.5  | suunnittelu (SEO ja some-jakaminen) |
+| 29.4. | 8    | suunnittelu ja toteutus (openGraph ja meta-tagien lisäys) |
+| 30.4. | 2    | jakamislinkki ja ponnahdusikkuna |
 | yht  |  | |
 
 | 8.12. | 5    | käyttöliittymän alustava toteutus, todojen luominen |
@@ -92,4 +113,4 @@ Olen jatkanut projektin kehittämistä yhdessä Nestori Virtasen kanssa. Pyysin 
 | 5.3.  | 2    | arkkitehtuurikuvauksen tarkennus |
 |       | 1    | käyttöohje |
 | 6.3.  | 2    | testaus |
-| yht   | 92   | | 
+| yht   | 83.5   | | 
