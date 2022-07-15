@@ -103,6 +103,8 @@ Olen jatkanut projektin kehittämistä yhdessä Nestori Virtasen kanssa. Pyysin 
 | 30.4. | 2    | jakamislinkki ja ponnahdusikkuna |
 | yht  | 83.5 | |
 
+| päivä | aika | mitä tein  |
+| :----:|:-----| :-----|
 | 1.5. | 4    | jakamislinkki ja ponnahdusikkuna |
 | 2.5  | 6    | toiminnallisuuden parannuksia |
 | 3.5  | 5    | asiakaspalaveri, bugikorjauksia |
